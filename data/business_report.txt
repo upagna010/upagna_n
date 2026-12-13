@@ -1,0 +1,59 @@
+
+====================================================
+CLOUDNOVA INFRASTRUCTURE PVT. LTD.
+DATA CENTER ENERGY & COOLING INTELLIGENCE REPORT
+YEAR: 2026
+====================================================
+
+PROJECT SUMMARY
+----------------------------------------------------
+Total Records: 1500
+Total Locations: 5
+Cooling Technologies: 3
+
+KEY PERFORMANCE INDICATORS
+----------------------------------------------------
+Total Energy: 977,071.31 kWh
+Total Electricity Cost: Rs. 8,286,987.77
+Overall PUE: 1.411
+Average Server Utilization: 59.57%
+Estimated Carbon Emissions: 684,330.15 kg
+
+BUSINESS INSIGHTS
+----------------------------------------------------
+Highest Energy Consumption Month: 7
+
+Highest PUE Location:
+Chennai (1.416)
+
+Lowest PUE Location:
+Pune (1.400)
+
+Highest Carbon Emissions Location:
+Hyderabad
+(146.30 tonnes)
+
+Lowest Cooling Energy Overhead:
+Immersion Cooling
+(18.00%)
+
+Utilization-Energy Correlation:
+0.788
+
+RECOMMENDATIONS
+----------------------------------------------------
+1.Monitor monthly electricity consumption.
+2. Investigate locations with higher PUE.
+3. Compare cooling technologies under similar workloads.
+4. Review server utilization and infrastructure capacity.
+5. Monitor estimated carbon emissions.
+
+DATA DISCLAIMER
+---------------------------------------- ------------
+All records are synthetic and generated for educational
+and portfolio demonstration purposes. They do not
+represent actual company operational measurements.
+
+====================================================
+END OF REPORT
+====================================================

@@ -1,0 +1,4 @@
+Cooling_Type,Average_IT_Energy,Average_Cooling_Energy,Average_Total_Energy,Average_PUE,Average_Temperature,Average_Water_Usage,Cooling_Overhead_Percent
+Air Cooling,462.09,194.08,695.59,1.51,24.96,55.12,42.0
+Immersion Cooling,444.13,79.94,562.19,1.26,24.68,51.52,18.0
+Liquid Cooling,467.99,117.0,625.0,1.34,25.38,55.82,25.0
