@@ -213,3 +213,43 @@ To analyze air quality (PM2.5, PM10, AQI) and provide health-risk insights to ci
 
 ### 👩‍💻 Author
 **Upagna** | Aspiring Data Analyst
+
+# CloudNova - Data Centre Analysis
+
+## 📌 Project Overview
+This project analyzes CloudNova's data centre performance using Python in Jupyter Notebook.
+The goal is to understand power usage, cooling efficiency, server utilization, and downtime patterns to improve operational efficiency.
+
+## 🛠️ Tools Used
+- Python
+- Jupyter Notebook
+- Pandas, NumPy
+- Matplotlib, Seaborn
+
+## 📂 Dataset
+- Source: `data/` folder
+- Contains data centre logs like power consumption, temperature, server load, uptime/downtime.
+
+## 🔍 Analysis Done
+1. Data Cleaning - handled missing values, duplicates
+2. Exploratory Data Analysis (EDA) - checked trends in power, temperature, load
+3. Visualization - created charts for PUE, energy usage, server utilization
+4. Insights - identified high power usage hours, cooling issues, under-utilized servers
+
+## 📊 Key Insights
+- Peak hours consume more power and increase temperature
+- Some servers are under-utilized while others are overloaded
+- Better cooling management can reduce energy cost
+- Planned maintenance can reduce downtime
+
+## 📁 Project Structure
+CloudNova-Data-Centre-Analysis/
+- data/
+- outputs/
+- CloudNova_Analysis.ipynb
+- README.md
+
+## ▶️ How to Run
+1. Open `CloudNova_Analysis.ipynb` in Jupyter Notebook
+2. Run all cells one by one
+3. Charts will appear in `outputs/` folder
